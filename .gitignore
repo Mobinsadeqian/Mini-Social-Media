@@ -1,0 +1,36 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Django ---
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# --- Environment Variables (خیلی مهم برای امنیت) ---
+.env
+.env.local
+
+# --- Virtual Environment ---
+# پوشه محیط مجازی (ممکن است اسمش venv یا env باشد)
+venv/
+env/
+.venv/
+
+# --- Media & Static ---
+# فایل‌های استاتیک جمع‌آوری شده (Collectstatic)
+staticfiles/
+# فایل‌های آپلود شده توسط کاربر (عکس‌ها نباید برن توی گیت)
+media/
+
+# --- IDEs & Editors ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
